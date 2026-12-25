@@ -1,6 +1,6 @@
 # Changelog
 
-## UNRELEASED
+## v0.14.0 - 2026-12-25
 
 ### Updated: Bevy 0.20
 
