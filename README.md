@@ -40,6 +40,7 @@ https://github.com/user-attachments/assets/9ce5283f-7d48-47dc-beef-9a7626858ed4
 
 | bevy | big_space |
 |------|-----------|
+| 0.20 | 0.14      |
 | 0.19 | 0.13      |
 | 0.18 | 0.12      |
 | 0.17 | 0.11      |
